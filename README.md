@@ -8,7 +8,7 @@ Can a machine-learning model tell which political party a speaker belongs to, fr
 
 1. **Data** — acquire and verify the Open Discourse tables ✅
 2. **Cleaning & splits** — filter procedural texts, build the labelled MP-speech set, era-aware train/test splits ✅
-3. **TF-IDF baselines** — logistic regression / linear SVM on word & character n-grams
+3. **TF-IDF baselines** — logistic regression / linear SVM on word & character n-grams ✅
 4. **German BERT fine-tune** — `bert-base-german-cased` on a documented stratified subset, compared against the baselines
 5. **Topic & era analysis** — topic modelling and per-era/per-party error analysis
 6. **Demo** — paste a German political text, get a predicted faction
@@ -19,3 +19,5 @@ Can a machine-learning model tell which political party a speaker belongs to, fr
 **Stage 1: data acquired** — 919,523 speeches, 4,386 politicians, 28 factions verified locally (see `data/DATA_CARD.md`).
 
 **Stage 2: dataset built** — 330,379 labelled MP speeches (≥ 20 words) in 7 factions (CDU/CSU, SPD, FDP, Grüne, DIE LINKE., PDS, AfD), split 80/10/10 into train 264,428 / validation 32,910 / test 33,041 (seed 42, zero id overlap; see `results/stage2_cleaning_log.md`).
+
+**Stage 3: TF-IDF baselines** — streaming TF-IDF (word 1–2 grams, 2^18 hashed features) + logistic regression and linear SVM on the full train split; test accuracy **0.467 (LR) / 0.486 (SVM)**, macro-F1 **0.384 / 0.434** (majority baseline 0.347, chance 0.143). Biggest confusion is CDU/CSU ↔ SPD; Grüne hardest, AfD over-predicted by the SVM. See `results/stage3_results_note.md`.

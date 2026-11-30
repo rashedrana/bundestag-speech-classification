@@ -1,0 +1,347 @@
+{
+  "stage": 3,
+  "seed": 42,
+  "classes": [
+    "CDU/CSU",
+    "SPD",
+    "FDP",
+    "Grüne",
+    "DIE LINKE.",
+    "PDS",
+    "AfD"
+  ],
+  "splits": {
+    "train_n": 264428,
+    "test_n": 33041
+  },
+  "train_class_counts": {
+    "CDU/CSU": 91693,
+    "SPD": 85185,
+    "FDP": 37426,
+    "Grüne": 28015,
+    "DIE LINKE.": 13088,
+    "PDS": 5189,
+    "AfD": 3832
+  },
+  "class_weight": "balanced, computed explicitly as n/(7*count) — partial_fit does not accept class_weight='balanced'",
+  "vectorizer": {
+    "method": "HashingVectorizer word 1-2 grams + manual smooth idf (sklearn formula) + sublinear tf + l2 normalisation",
+    "n_features": 262144,
+    "note": "Streaming TF-IDF: TfidfTransformer has no partial_fit, so document frequencies were accumulated in chunks over the full training split (pass 1) and applied manually."
+  },
+  "models": {
+    "logistic_regression": {
+      "estimator": "SGDClassifier(loss='log_loss', alpha=1e-4, class_weight=<explicit balanced dict>, average=True, learning_rate='constant', eta0=0.01)",
+      "epochs": 5,
+      "selected_on": "validation split (accuracy 0.4716, macro-F1 0.3852)"
+    },
+    "linear_svm": {
+      "estimator": "SGDClassifier(loss='hinge', alpha=1e-4, class_weight=<explicit balanced dict>, average=True)",
+      "epochs": 3
+    }
+  },
+  "train_seconds": 710.4,
+  "eval_seconds": 38.3,
+  "total_seconds": 1778.8,
+  "results": {
+    "logistic_regression": {
+      "accuracy": 0.46714687812112227,
+      "macro_f1": 0.3835967446078058,
+      "weighted_f1": 0.44249034557580313,
+      "per_class": {
+        "CDU/CSU": {
+          "precision": 0.4563962321482832,
+          "recall": 0.6558379180857568,
+          "f1": 0.5382355049093385,
+          "support": 11451
+        },
+        "SPD": {
+          "precision": 0.4740753395404459,
+          "recall": 0.5142221810432688,
+          "f1": 0.49333333333333335,
+          "support": 10793
+        },
+        "FDP": {
+          "precision": 0.4219858156028369,
+          "recall": 0.25591397849462366,
+          "f1": 0.31860776439089694,
+          "support": 4650
+        },
+        "Grüne": {
+          "precision": 0.552833078101072,
+          "recall": 0.10264429911856696,
+          "f1": 0.17314148681055155,
+          "support": 3517
+        },
+        "DIE LINKE.": {
+          "precision": 0.6185819070904646,
+          "recall": 0.3337730870712401,
+          "f1": 0.43359040274207367,
+          "support": 1516
+        },
+        "PDS": {
+          "precision": 0.6482758620689655,
+          "recall": 0.14664586583463338,
+          "f1": 0.23918575063613232,
+          "support": 641
+        },
+        "AfD": {
+          "precision": 0.5056433408577878,
+          "recall": 0.47357293868921774,
+          "f1": 0.4890829694323144,
+          "support": 473
+        }
+      },
+      "confusion_matrix": [
+        [
+          7510,
+          3175,
+          612,
+          43,
+          50,
+          14,
+          47
+        ],
+        [
+          4433,
+          5550,
+          638,
+          61,
+          46,
+          12,
+          53
+        ],
+        [
+          2233,
+          1098,
+          1190,
+          45,
+          48,
+          6,
+          30
+        ],
+        [
+          1407,
+          1327,
+          218,
+          361,
+          151,
+          14,
+          39
+        ],
+        [
+          466,
+          277,
+          93,
+          121,
+          506,
+          5,
+          48
+        ],
+        [
+          263,
+          248,
+          18,
+          11,
+          5,
+          94,
+          2
+        ],
+        [
+          143,
+          32,
+          51,
+          11,
+          12,
+          0,
+          224
+        ]
+      ]
+    },
+    "linear_svm": {
+      "accuracy": 0.4858206470748464,
+      "macro_f1": 0.4337870989218882,
+      "weighted_f1": 0.5088327852559307,
+      "per_class": {
+        "CDU/CSU": {
+          "precision": 0.6824921779349749,
+          "recall": 0.43812767443891365,
+          "f1": 0.5336666312094458,
+          "support": 11451
+        },
+        "SPD": {
+          "precision": 0.5652093367914042,
+          "recall": 0.5653664412118966,
+          "f1": 0.5652878780860624,
+          "support": 10793
+        },
+        "FDP": {
+          "precision": 0.4169278996865204,
+          "recall": 0.4862365591397849,
+          "f1": 0.44892286309937457,
+          "support": 4650
+        },
+        "Grüne": {
+          "precision": 0.5961981566820277,
+          "recall": 0.2942849019050327,
+          "f1": 0.39406053683609366,
+          "support": 3517
+        },
+        "DIE LINKE.": {
+          "precision": 0.46149816657936094,
+          "recall": 0.5811345646437994,
+          "f1": 0.5144525547445256,
+          "support": 1516
+        },
+        "PDS": {
+          "precision": 0.3465909090909091,
+          "recall": 0.5709828393135725,
+          "f1": 0.4313494401885681,
+          "support": 641
+        },
+        "AfD": {
+          "precision": 0.08176100628930817,
+          "recall": 0.8245243128964059,
+          "f1": 0.14876978828914744,
+          "support": 473
+        }
+      },
+      "confusion_matrix": [
+        [
+          5017,
+          2677,
+          1582,
+          215,
+          260,
+          214,
+          1486
+        ],
+        [
+          1446,
+          6102,
+          1151,
+          293,
+          279,
+          212,
+          1310
+        ],
+        [
+          683,
+          880,
+          2261,
+          104,
+          94,
+          65,
+          563
+        ],
+        [
+          153,
+          858,
+          318,
+          1035,
+          315,
+          164,
+          674
+        ],
+        [
+          20,
+          164,
+          69,
+          70,
+          881,
+          32,
+          280
+        ],
+        [
+          26,
+          97,
+          20,
+          9,
+          56,
+          366,
+          67
+        ],
+        [
+          6,
+          18,
+          22,
+          10,
+          24,
+          3,
+          390
+        ]
+      ]
+    }
+  },
+  "logistic_regression_first_attempt": {
+    "estimator": "SGDClassifier(loss='log_loss', alpha=1e-4, class_weight=<explicit balanced dict>, average=True, learning_rate='optimal' (default), 3 epochs)",
+    "test_accuracy": 0.4419055113344027,
+    "test_macro_f1": 0.20597211267785967,
+    "problem": "Collapsed onto 3 of 7 classes: recall 0.2% Grüne, 0.4% DIE LINKE., 2.0% PDS, 0% AfD. Same setup trained the SVM fine, so this was an LR optimisation instability, not a data problem. Replaced by the constant-lr retry above; the collapsed run is kept here for honesty, its confusion matrix was superseded.",
+    "confusion_matrix": [
+      [
+        5794,
+        4415,
+        1242,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2667,
+        6964,
+        1161,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1352,
+        1477,
+        1818,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        743,
+        2291,
+        477,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        290,
+        997,
+        220,
+        3,
+        6,
+        0,
+        0
+      ],
+      [
+        206,
+        376,
+        46,
+        0,
+        0,
+        13,
+        0
+      ],
+      [
+        168,
+        170,
+        135,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

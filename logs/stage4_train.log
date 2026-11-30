@@ -1,0 +1,21 @@
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 173.64it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 204.80it/s]Loading weights:  32%|███▏      | 64/199 [00:00<00:00, 198.64it/s]Loading weights:  46%|████▌     | 91/199 [00:00<00:00, 207.37it/s]Loading weights:  56%|█████▋    | 112/199 [00:00<00:00, 115.40it/s]Loading weights:  64%|██████▍   | 128/199 [00:00<00:00, 123.15it/s]Loading weights:  92%|█████████▏| 184/199 [00:01<00:00, 214.66it/s]Loading weights: 100%|██████████| 199/199 [00:01<00:00, 192.14it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    20.1s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    20.8s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    20.8s] tokenizing train/val
+[    38.5s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[  3133.2s] epoch 1 step 100/1750 loss 1.9754 lr 1.15e-05

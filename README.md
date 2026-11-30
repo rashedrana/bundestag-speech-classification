@@ -1,1 +1,19 @@
-# Bundestag Speech Classification
+# German Bundestag Speech Classification — Predicting a Speaker's Party from Speech Text, 1949–2021
+
+Can a machine-learning model tell which political party a speaker belongs to, from the text of a speech alone? This project trains and compares text-classification models — TF-IDF baselines and a fine-tuned German BERT — on the plenary speeches of the German Bundestag, the largest public corpus of German parliamentary speech: over 900,000 speeches from more than 4,000 politicians across seven decades. The models learn each faction's characteristic language, and the project analyses where they succeed, where they confuse parties, and how political language changes across eras.
+
+**Dataset:** [Open Discourse](https://www.opendiscourse.de/) — the comprehensive annotated corpus of the parliamentary protocols of the German Bundestag (Harvard Dataverse, DOI [10.7910/DVN/FIKIBO](https://doi.org/10.7910/DVN/FIKIBO), CC0 1.0). See `data/DATA_CARD.md` for verified counts and known issues.
+
+## Stage plan
+
+1. **Data** — acquire and verify the Open Discourse tables ✅
+2. **Cleaning & splits** — filter procedural texts, build the labelled MP-speech set, era-aware train/test splits
+3. **TF-IDF baselines** — logistic regression / linear SVM on word & character n-grams
+4. **German BERT fine-tune** — `bert-base-german-cased` on a documented stratified subset, compared against the baselines
+5. **Topic & era analysis** — topic modelling and per-era/per-party error analysis
+6. **Demo** — paste a German political text, get a predicted faction
+7. **Publish** — final repo polish, results, and a scientific paper
+
+## Status
+
+**Stage 1: data acquired** — 919,523 speeches, 4,386 politicians, 28 factions verified locally (see `data/DATA_CARD.md`).

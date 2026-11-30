@@ -1,0 +1,354 @@
+{
+  "rows": {
+    "politicians": 4386,
+    "factions": 28,
+    "electoral_terms": 20,
+    "speeches": 919523
+  },
+  "factions_table": [
+    {
+      "id": -1,
+      "abbreviation": "not found",
+      "full_name": "not found"
+    },
+    {
+      "id": 0,
+      "abbreviation": "AfD",
+      "full_name": "Alternative für Deutschland"
+    },
+    {
+      "id": 1,
+      "abbreviation": "BHE",
+      "full_name": "Block der Heimatvertriebenen und Entrechteten"
+    },
+    {
+      "id": 2,
+      "abbreviation": "BP",
+      "full_name": "Bayernpartei"
+    },
+    {
+      "id": 3,
+      "abbreviation": "Grüne",
+      "full_name": "Bündnis 90/Die Grünen"
+    },
+    {
+      "id": 4,
+      "abbreviation": "CDU/CSU",
+      "full_name": "Christlich Demokratische Union Deutschlands/Christlich-Soziale Union in Bayern"
+    },
+    {
+      "id": 5,
+      "abbreviation": "DA",
+      "full_name": "Demokratische Arbeitsgemeinschaft"
+    },
+    {
+      "id": 6,
+      "abbreviation": "DIE LINKE.",
+      "full_name": "DIE LINKE."
+    },
+    {
+      "id": 7,
+      "abbreviation": "DP",
+      "full_name": "Deutsche Partei"
+    },
+    {
+      "id": 8,
+      "abbreviation": "DP/DBP",
+      "full_name": "Deutsche Partei/Deutsche Partei Bayern"
+    },
+    {
+      "id": 9,
+      "abbreviation": "DP/FVP",
+      "full_name": "Deutsche Partei/Freie Volkspartei"
+    },
+    {
+      "id": 10,
+      "abbreviation": "DPB",
+      "full_name": "Deutsche Partei Bayern"
+    },
+    {
+      "id": 11,
+      "abbreviation": "DRP",
+      "full_name": "Deutsche Reformpartei"
+    },
+    {
+      "id": 12,
+      "abbreviation": "DRP/NR",
+      "full_name": "Deutsche Reichspartei/Nationale Rechte"
+    },
+    {
+      "id": 13,
+      "abbreviation": "FDP",
+      "full_name": "Freie Demokratische Partei"
+    },
+    {
+      "id": 14,
+      "abbreviation": "FU",
+      "full_name": "Föderalistische Union"
+    },
+    {
+      "id": 15,
+      "abbreviation": "FVP",
+      "full_name": "Freie Volkspartei"
+    },
+    {
+      "id": 16,
+      "abbreviation": "Fraktionslos",
+      "full_name": "Fraktionslos"
+    },
+    {
+      "id": 17,
+      "abbreviation": "GB/BHE",
+      "full_name": "Gesamtdeutscher Block/Bund der Heimatvertriebenen und Entrechteten"
+    },
+    {
+      "id": 18,
+      "abbreviation": "Gast",
+      "full_name": "Gast"
+    },
+    {
+      "id": 19,
+      "abbreviation": "KO",
+      "full_name": "Kraft/Oberländer-Gruppe"
+    },
+    {
+      "id": 20,
+      "abbreviation": "KPD",
+      "full_name": "Kommunistische Partei Deutschlands"
+    },
+    {
+      "id": 21,
+      "abbreviation": "NR",
+      "full_name": "Nationale Rechte"
+    },
+    {
+      "id": 22,
+      "abbreviation": "PDS",
+      "full_name": "Partei des Demokratischen Sozialismus"
+    },
+    {
+      "id": 23,
+      "abbreviation": "SPD",
+      "full_name": "Sozialdemokratische Partei Deutschlands"
+    },
+    {
+      "id": 24,
+      "abbreviation": "SSW",
+      "full_name": "Südschleswigscher Wählerverband"
+    },
+    {
+      "id": 25,
+      "abbreviation": "WAV",
+      "full_name": "Wirtschaftliche Aufbau-Vereinigung"
+    },
+    {
+      "id": 26,
+      "abbreviation": "Z",
+      "full_name": "Deutsche Zentrumspartei"
+    }
+  ],
+  "missing_politicians": {
+    "id": 0,
+    "first_name": 0,
+    "last_name": 0,
+    "birth_place": 22,
+    "birth_country": 20,
+    "birth_date": 20,
+    "death_date": 2448,
+    "gender": 20,
+    "profession": 26,
+    "aristocracy": 4347,
+    "academic_title": 3295
+  },
+  "date_range": [
+    "1949-09-12",
+    "2022-05-20"
+  ],
+  "speeches_per_term": {
+    "1": 28906,
+    "2": 26081,
+    "3": 22823,
+    "4": 41213,
+    "5": 54107,
+    "6": 35575,
+    "7": 57332,
+    "8": 52302,
+    "9": 30675,
+    "10": 64869,
+    "11": 57643,
+    "12": 58035,
+    "13": 57469,
+    "14": 53516,
+    "15": 36906,
+    "16": 52018,
+    "17": 64556,
+    "18": 52660,
+    "19": 64025,
+    "20": 8812
+  },
+  "faction_distribution": [
+    {
+      "faction_id": -1,
+      "abbreviation": "not found",
+      "full_name": "not found",
+      "speeches": 539649
+    },
+    {
+      "faction_id": 4,
+      "abbreviation": "CDU/CSU",
+      "full_name": "Christlich Demokratische Union Deutschlands/Christlich-Soziale Union in Bayern",
+      "speeches": 129767
+    },
+    {
+      "faction_id": 23,
+      "abbreviation": "SPD",
+      "full_name": "Sozialdemokratische Partei Deutschlands",
+      "speeches": 120770
+    },
+    {
+      "faction_id": 13,
+      "abbreviation": "FDP",
+      "full_name": "Freie Demokratische Partei",
+      "speeches": 52971
+    },
+    {
+      "faction_id": 3,
+      "abbreviation": "Grüne",
+      "full_name": "Bündnis 90/Die Grünen",
+      "speeches": 38987
+    },
+    {
+      "faction_id": 6,
+      "abbreviation": "DIE LINKE.",
+      "full_name": "DIE LINKE.",
+      "speeches": 17365
+    },
+    {
+      "faction_id": 22,
+      "abbreviation": "PDS",
+      "full_name": "Partei des Demokratischen Sozialismus",
+      "speeches": 7058
+    },
+    {
+      "faction_id": 0,
+      "abbreviation": "AfD",
+      "full_name": "Alternative für Deutschland",
+      "speeches": 5288
+    },
+    {
+      "faction_id": 16,
+      "abbreviation": "Fraktionslos",
+      "full_name": "Fraktionslos",
+      "speeches": 1982
+    },
+    {
+      "faction_id": 20,
+      "abbreviation": "KPD",
+      "full_name": "Kommunistische Partei Deutschlands",
+      "speeches": 1782
+    },
+    {
+      "faction_id": 7,
+      "abbreviation": "DP",
+      "full_name": "Deutsche Partei",
+      "speeches": 1639
+    },
+    {
+      "faction_id": 17,
+      "abbreviation": "GB/BHE",
+      "full_name": "Gesamtdeutscher Block/Bund der Heimatvertriebenen und Entrechteten",
+      "speeches": 655
+    },
+    {
+      "faction_id": 26,
+      "abbreviation": "Z",
+      "full_name": "Deutsche Zentrumspartei",
+      "speeches": 420
+    },
+    {
+      "faction_id": 2,
+      "abbreviation": "BP",
+      "full_name": "Bayernpartei",
+      "speeches": 400
+    },
+    {
+      "faction_id": 14,
+      "abbreviation": "FU",
+      "full_name": "Föderalistische Union",
+      "speeches": 295
+    },
+    {
+      "faction_id": 25,
+      "abbreviation": "WAV",
+      "full_name": "Wirtschaftliche Aufbau-Vereinigung",
+      "speeches": 273
+    },
+    {
+      "faction_id": 15,
+      "abbreviation": "FVP",
+      "full_name": "Freie Volkspartei",
+      "speeches": 74
+    },
+    {
+      "faction_id": 11,
+      "abbreviation": "DRP",
+      "full_name": "Deutsche Reformpartei",
+      "speeches": 54
+    },
+    {
+      "faction_id": 21,
+      "abbreviation": "NR",
+      "full_name": "Nationale Rechte",
+      "speeches": 32
+    },
+    {
+      "faction_id": 5,
+      "abbreviation": "DA",
+      "full_name": "Demokratische Arbeitsgemeinschaft",
+      "speeches": 32
+    },
+    {
+      "faction_id": 24,
+      "abbreviation": "SSW",
+      "full_name": "Südschleswigscher Wählerverband",
+      "speeches": 18
+    },
+    {
+      "faction_id": 18,
+      "abbreviation": "Gast",
+      "full_name": "Gast",
+      "speeches": 12
+    }
+  ],
+  "text_stats": {
+    "mean_words": 231.0308670908721,
+    "median_words": 42.0,
+    "min_words": 0,
+    "max_words": 21137,
+    "pct_under_20_words": 38.07517593360906,
+    "pct_empty": 0.018705350491504836,
+    "total_words": 212438196
+  },
+  "missing_speeches": {
+    "id": 0,
+    "politician_id": 0,
+    "faction_id": 0,
+    "date": 0,
+    "electoral_term": 0,
+    "session": 0,
+    "position_short": 0,
+    "speech_content": 0
+  },
+  "unique_politicians_in_speeches": 4087,
+  "unique_sessions": 280,
+  "positions": {
+    "Presidium of Parliament": 390321,
+    "Member of Parliament": 380024,
+    "Secretary of State": 84443,
+    "Minister": 46497,
+    "Guest": 15562,
+    "Chancellor": 2643,
+    "Not found": 33
+  },
+  "core_rows": 919523
+}

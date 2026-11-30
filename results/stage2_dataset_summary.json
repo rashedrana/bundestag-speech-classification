@@ -1,0 +1,201 @@
+{
+  "stage": 2,
+  "seed": 42,
+  "min_words": 20,
+  "min_class_speeches": 3000,
+  "splits": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "funnel": {
+    "total_speeches_scanned": 919523,
+    "mp_labelled_speeches": 379874,
+    "mp_labelled_ge20_words": 337448,
+    "kept_after_class_filter": 330379,
+    "dropped_no_faction_or_not_mp": 539649,
+    "dropped_under_20_words_mp_labelled": 42426,
+    "dropped_small_classes": 7069
+  },
+  "classes": [
+    {
+      "faction_id": 4,
+      "abbreviation": "CDU/CSU",
+      "speeches": 114622
+    },
+    {
+      "faction_id": 23,
+      "abbreviation": "SPD",
+      "speeches": 106519
+    },
+    {
+      "faction_id": 13,
+      "abbreviation": "FDP",
+      "speeches": 46656
+    },
+    {
+      "faction_id": 3,
+      "abbreviation": "Grüne",
+      "speeches": 35085
+    },
+    {
+      "faction_id": 6,
+      "abbreviation": "DIE LINKE.",
+      "speeches": 16236
+    },
+    {
+      "faction_id": 22,
+      "abbreviation": "PDS",
+      "speeches": 6493
+    },
+    {
+      "faction_id": 0,
+      "abbreviation": "AfD",
+      "speeches": 4768
+    }
+  ],
+  "excluded_factions_under_3000_after_filter": [
+    {
+      "faction_id": 16,
+      "abbreviation": "Fraktionslos",
+      "speeches": 1824
+    },
+    {
+      "faction_id": 20,
+      "abbreviation": "KPD",
+      "speeches": 1605
+    },
+    {
+      "faction_id": 7,
+      "abbreviation": "DP",
+      "speeches": 1512
+    },
+    {
+      "faction_id": 17,
+      "abbreviation": "GB/BHE",
+      "speeches": 618
+    },
+    {
+      "faction_id": 26,
+      "abbreviation": "Z",
+      "speeches": 397
+    },
+    {
+      "faction_id": 2,
+      "abbreviation": "BP",
+      "speeches": 378
+    },
+    {
+      "faction_id": 14,
+      "abbreviation": "FU",
+      "speeches": 287
+    },
+    {
+      "faction_id": 25,
+      "abbreviation": "WAV",
+      "speeches": 254
+    },
+    {
+      "faction_id": 15,
+      "abbreviation": "FVP",
+      "speeches": 65
+    },
+    {
+      "faction_id": 11,
+      "abbreviation": "DRP",
+      "speeches": 44
+    },
+    {
+      "faction_id": 21,
+      "abbreviation": "NR",
+      "speeches": 30
+    },
+    {
+      "faction_id": 5,
+      "abbreviation": "DA",
+      "speeches": 29
+    },
+    {
+      "faction_id": 24,
+      "abbreviation": "SSW",
+      "speeches": 16
+    },
+    {
+      "faction_id": 18,
+      "abbreviation": "Gast",
+      "speeches": 10
+    }
+  ],
+  "split_sizes": {
+    "train": {
+      "total": 264428,
+      "per_class": {
+        "CDU/CSU": 91693,
+        "SPD": 85185,
+        "FDP": 37426,
+        "Grüne": 28015,
+        "DIE LINKE.": 13088,
+        "PDS": 5189,
+        "AfD": 3832
+      }
+    },
+    "validation": {
+      "total": 32910,
+      "per_class": {
+        "CDU/CSU": 11478,
+        "SPD": 10541,
+        "FDP": 4580,
+        "Grüne": 3553,
+        "DIE LINKE.": 1632,
+        "PDS": 663,
+        "AfD": 463
+      }
+    },
+    "test": {
+      "total": 33041,
+      "per_class": {
+        "CDU/CSU": 11451,
+        "SPD": 10793,
+        "FDP": 4650,
+        "Grüne": 3517,
+        "DIE LINKE.": 1516,
+        "PDS": 641,
+        "AfD": 473
+      }
+    }
+  },
+  "split_word_stats": {
+    "train": {
+      "mean_words": 452.3028650521125,
+      "median_words": 204.0,
+      "min_words": 20,
+      "max_words": 12058
+    },
+    "validation": {
+      "mean_words": 454.4110604679429,
+      "median_words": 211.0,
+      "min_words": 20,
+      "max_words": 9353
+    },
+    "test": {
+      "mean_words": 446.8429526951363,
+      "median_words": 199.0,
+      "min_words": 20,
+      "max_words": 9473
+    }
+  },
+  "split_date_ranges": {
+    "train": [
+      "1949-09-15",
+      "2022-05-20"
+    ],
+    "validation": [
+      "1949-09-21",
+      "2022-05-20"
+    ],
+    "test": [
+      "1949-09-21",
+      "2022-05-20"
+    ]
+  }
+}

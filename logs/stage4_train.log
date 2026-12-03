@@ -19,3 +19,631 @@ Notes:
 [    20.8s] tokenizing train/val
 [    38.5s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
 [  3133.2s] epoch 1 step 100/1750 loss 1.9754 lr 1.15e-05
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  31%|███       | 61/199 [00:00<00:00, 177.38it/s]Loading weights:  48%|████▊     | 96/199 [00:00<00:00, 194.33it/s]Loading weights:  73%|███████▎  | 146/199 [00:00<00:00, 214.61it/s]Loading weights:  85%|████████▍ | 169/199 [00:00<00:00, 211.20it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 240.70it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    31.3s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    32.2s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    32.2s] tokenizing train/val
+[    48.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[  1475.1s] checkpoint saved at step 50 (epoch 1, batch 50)
+[  2747.0s] epoch 1 step 100/1750 loss 1.9415 lr 1.15e-05
+[  2757.5s] checkpoint saved at step 100 (epoch 1, batch 100)
+[  4062.8s] checkpoint saved at step 150 (epoch 1, batch 150)
+[  5332.6s] epoch 1 step 200/1750 loss 1.7898 lr 1.97e-05
+[  5342.4s] checkpoint saved at step 200 (epoch 1, batch 200)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/199 [00:00<00:04, 47.72it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 209.55it/s]Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 209.75it/s]Loading weights:  44%|████▍     | 88/199 [00:00<00:00, 202.43it/s]Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 229.81it/s]Loading weights:  80%|████████  | 160/199 [00:00<00:00, 235.23it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 246.36it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    19.4s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    20.4s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    20.4s] tokenizing train/val
+[    37.3s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    45.0s] resumed from checkpoint: step 200/1750, epoch 1, skipping 200 batches
+[  1542.2s] checkpoint saved at step 250 (epoch 1, batch 250)
+[  2922.8s] epoch 1 step 300/1750 loss 1.6437 lr 1.84e-05
+[  2932.8s] checkpoint saved at step 300 (epoch 1, batch 300)
+[  4340.3s] checkpoint saved at step 350 (epoch 1, batch 350)
+[  5769.8s] epoch 1 step 400/1750 loss 1.5912 lr 1.71e-05
+[  5780.7s] checkpoint saved at step 400 (epoch 1, batch 400)
+[  7215.6s] checkpoint saved at step 450 (epoch 1, batch 450)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  19%|█▊        | 37/199 [00:00<00:00, 359.64it/s]Loading weights:  37%|███▋      | 73/199 [00:00<00:00, 353.31it/s]Loading weights:  56%|█████▌    | 111/199 [00:00<00:00, 358.31it/s]Loading weights:  74%|███████▍  | 147/199 [00:00<00:00, 341.69it/s]Loading weights:  91%|█████████▏| 182/199 [00:00<00:00, 311.48it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 354.85it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    15.8s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.3s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.3s] tokenizing train/val
+[    30.1s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    37.2s] resumed from checkpoint: step 450/1750, epoch 1, skipping 450 batches
+[  1369.1s] epoch 1 step 500/1750 loss 1.4588 lr 1.59e-05
+[  1379.5s] checkpoint saved at step 500 (epoch 1, batch 500)
+[  2680.3s] checkpoint saved at step 550 (epoch 1, batch 550)
+[  3983.5s] epoch 1 step 600/1750 loss 1.5368 lr 1.46e-05
+[  3993.5s] checkpoint saved at step 600 (epoch 1, batch 600)
+[  5314.1s] checkpoint saved at step 650 (epoch 1, batch 650)
+[  6627.3s] epoch 1 step 700/1750 loss 1.4872 lr 1.33e-05
+[  6637.4s] checkpoint saved at step 700 (epoch 1, batch 700)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 30/199 [00:00<00:00, 288.26it/s]Loading weights:  32%|███▏      | 64/199 [00:00<00:00, 317.56it/s]Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 372.83it/s]Loading weights:  73%|███████▎  | 146/199 [00:00<00:00, 296.33it/s]Loading weights:  93%|█████████▎| 185/199 [00:00<00:00, 307.85it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 335.58it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    14.5s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    15.2s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    15.2s] tokenizing train/val
+[    29.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    37.2s] resumed from checkpoint: step 700/1750, epoch 1, skipping 700 batches
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 42/199 [00:00<00:00, 362.37it/s]Loading weights:  40%|███▉      | 79/199 [00:00<00:00, 222.14it/s]Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 275.24it/s]Loading weights:  78%|███████▊  | 156/199 [00:00<00:00, 262.06it/s]Loading weights:  92%|█████████▏| 184/199 [00:00<00:00, 260.20it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 283.64it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    18.8s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    19.4s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    19.4s] tokenizing train/val
+[    36.0s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    44.1s] resumed from checkpoint: step 700/1750, epoch 1, skipping 700 batches
+[  1500.7s] checkpoint saved at step 750 (epoch 1, batch 750)
+[  2924.9s] epoch 1 step 800/1750 loss 1.4503 lr 1.21e-05
+[  2935.3s] checkpoint saved at step 800 (epoch 1, batch 800)
+[  4405.8s] checkpoint saved at step 850 (epoch 1, batch 850)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 31/199 [00:00<00:00, 309.09it/s]Loading weights:  38%|███▊      | 75/199 [00:00<00:00, 344.71it/s]Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 324.61it/s]Loading weights:  72%|███████▏  | 144/199 [00:00<00:00, 326.36it/s]Loading weights:  89%|████████▉ | 178/199 [00:00<00:00, 329.52it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 340.52it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    15.2s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    15.7s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    15.7s] tokenizing train/val
+[    29.4s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    36.8s] resumed from checkpoint: step 850/1750, epoch 1, skipping 850 batches
+[  1787.6s] epoch 1 done: val acc 0.4371 macro-F1 0.3890
+[  1798.0s] checkpoint saved at step 875 (epoch 2, batch 0)
+[  2420.6s] epoch 2 step 900/1750 loss 1.2338 lr 1.08e-05
+[  2431.6s] checkpoint saved at step 900 (epoch 2, batch 25)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 43/199 [00:00<00:00, 391.55it/s]Loading weights:  42%|████▏     | 83/199 [00:00<00:00, 337.43it/s]Loading weights:  59%|█████▉    | 118/199 [00:00<00:00, 290.62it/s]Loading weights:  79%|███████▉  | 157/199 [00:00<00:00, 309.51it/s]Loading weights:  95%|█████████▍| 189/199 [00:00<00:00, 300.76it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 324.56it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    13.8s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    14.3s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    14.3s] tokenizing train/val
+[    28.1s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    35.0s] resumed from checkpoint: step 900/1750, epoch 2, skipping 25 batches
+[  1306.7s] checkpoint saved at step 950 (epoch 2, batch 75)
+[  2563.2s] epoch 2 step 1000/1750 loss 1.4099 lr 9.52e-06
+[  2573.2s] checkpoint saved at step 1000 (epoch 2, batch 125)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  18%|█▊        | 35/199 [00:00<00:00, 340.22it/s]Loading weights:  35%|███▌      | 70/199 [00:00<00:00, 297.40it/s]Loading weights:  54%|█████▍    | 108/199 [00:00<00:00, 329.69it/s]Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 307.88it/s]Loading weights:  89%|████████▉ | 177/199 [00:00<00:00, 314.37it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 337.72it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    13.7s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    14.2s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    14.2s] tokenizing train/val
+[    27.8s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    35.4s] resumed from checkpoint: step 1000/1750, epoch 2, skipping 125 batches
+[  1348.7s] checkpoint saved at step 1050 (epoch 2, batch 175)
+[  2600.6s] epoch 2 step 1100/1750 loss 1.3669 lr 8.25e-06
+[  2611.1s] checkpoint saved at step 1100 (epoch 2, batch 225)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 30/199 [00:00<00:00, 231.53it/s]Loading weights:  32%|███▏      | 63/199 [00:00<00:00, 252.19it/s]Loading weights:  45%|████▌     | 90/199 [00:00<00:00, 211.71it/s]Loading weights:  56%|█████▋    | 112/199 [00:00<00:00, 202.31it/s]Loading weights:  68%|██████▊   | 135/199 [00:00<00:00, 204.09it/s]Loading weights:  79%|███████▉  | 157/199 [00:00<00:00, 175.64it/s]Loading weights:  92%|█████████▏| 184/199 [00:00<00:00, 197.17it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 218.56it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    12.4s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    13.0s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    13.0s] tokenizing train/val
+[    27.0s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    34.1s] resumed from checkpoint: step 1100/1750, epoch 2, skipping 225 batches
+[  1415.3s] checkpoint saved at step 1150 (epoch 2, batch 275)
+[  2690.6s] epoch 2 step 1200/1750 loss 1.3163 lr 6.98e-06
+[  2702.0s] checkpoint saved at step 1200 (epoch 2, batch 325)
+[  3990.4s] checkpoint saved at step 1250 (epoch 2, batch 375)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 41/199 [00:00<00:00, 388.14it/s]Loading weights:  40%|████      | 80/199 [00:00<00:00, 303.70it/s]Loading weights:  56%|█████▋    | 112/199 [00:00<00:00, 265.62it/s]Loading weights:  70%|███████   | 140/199 [00:00<00:00, 226.97it/s]Loading weights:  84%|████████▍ | 168/199 [00:00<00:00, 234.59it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 265.74it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    18.3s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    19.1s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    19.1s] tokenizing train/val
+[    35.7s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    43.8s] resumed from checkpoint: step 1250/1750, epoch 2, skipping 375 batches
+[  1506.1s] epoch 2 step 1300/1750 loss 1.2924 lr 5.71e-06
+[  1516.4s] checkpoint saved at step 1300 (epoch 2, batch 425)
+[  2921.9s] checkpoint saved at step 1350 (epoch 2, batch 475)
+[  4346.0s] epoch 2 step 1400/1750 loss 1.2144 lr 4.44e-06
+[  4356.5s] checkpoint saved at step 1400 (epoch 2, batch 525)
+[  5989.3s] checkpoint saved at step 1450 (epoch 2, batch 575)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 32/199 [00:00<00:00, 243.77it/s]Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 172.22it/s]Loading weights:  47%|████▋     | 94/199 [00:00<00:00, 238.60it/s]Loading weights:  61%|██████    | 121/199 [00:00<00:00, 201.96it/s]Loading weights:  72%|███████▏  | 144/199 [00:00<00:00, 208.45it/s]Loading weights:  84%|████████▍ | 167/199 [00:00<00:00, 197.12it/s]Loading weights:  94%|█████████▍| 188/199 [00:00<00:00, 174.75it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 203.73it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    15.8s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.4s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.4s] tokenizing train/val
+[    34.0s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    45.7s] resumed from checkpoint: step 1450/1750, epoch 2, skipping 575 batches
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▊         | 17/199 [00:00<00:01, 124.61it/s]Loading weights:  15%|█▌        | 30/199 [00:00<00:01, 126.86it/s]Loading weights:  26%|██▌       | 51/199 [00:00<00:00, 159.46it/s]Loading weights:  35%|███▍      | 69/199 [00:00<00:00, 158.01it/s]Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 114.72it/s]Loading weights:  49%|████▉     | 98/199 [00:00<00:01, 85.75it/s] Loading weights:  56%|█████▌    | 111/199 [00:01<00:00, 90.88it/s]Loading weights:  61%|██████▏   | 122/199 [00:01<00:00, 82.52it/s]Loading weights:  66%|██████▋   | 132/199 [00:01<00:00, 84.94it/s]Loading weights:  71%|███████▏  | 142/199 [00:01<00:00, 86.26it/s]Loading weights:  87%|████████▋ | 173/199 [00:01<00:00, 122.05it/s]Loading weights: 100%|██████████| 199/199 [00:01<00:00, 124.51it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    16.1s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.8s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.8s] tokenizing train/val
+[    32.8s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    43.1s] resumed from checkpoint: step 1450/1750, epoch 2, skipping 575 batches
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   8%|▊         | 15/199 [00:00<00:01, 141.70it/s]Loading weights:  20%|█▉        | 39/199 [00:00<00:00, 173.54it/s]Loading weights:  36%|███▌      | 71/199 [00:00<00:00, 220.37it/s]Loading weights:  52%|█████▏    | 103/199 [00:00<00:00, 245.67it/s]Loading weights:  64%|██████▍   | 128/199 [00:00<00:00, 222.58it/s]Loading weights:  76%|███████▋  | 152/199 [00:00<00:00, 219.82it/s]Loading weights:  89%|████████▉ | 177/199 [00:00<00:00, 202.11it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 227.44it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    16.3s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.9s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.9s] tokenizing train/val
+[    33.1s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    42.0s] resumed from checkpoint: step 1450/1750, epoch 2, skipping 575 batches
+[  1506.0s] epoch 2 step 1500/1750 loss 1.2496 lr 3.17e-06
+[  1517.3s] checkpoint saved at step 1500 (epoch 2, batch 625)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  11%|█         | 22/199 [00:00<00:00, 192.11it/s]Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 256.75it/s]Loading weights:  45%|████▌     | 90/199 [00:00<00:00, 268.03it/s]Loading weights:  59%|█████▉    | 118/199 [00:00<00:00, 268.86it/s]Loading weights:  73%|███████▎  | 145/199 [00:00<00:00, 233.71it/s]Loading weights:  92%|█████████▏| 183/199 [00:00<00:00, 269.21it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 263.08it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    15.3s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.0s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.0s] tokenizing train/val
+[    35.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    45.4s] resumed from checkpoint: step 1500/1750, epoch 2, skipping 625 batches
+[  1657.8s] checkpoint saved at step 1550 (epoch 2, batch 675)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   2%|▏         | 3/199 [00:00<00:08, 24.17it/s]Loading weights:  25%|██▌       | 50/199 [00:00<00:00, 241.30it/s]Loading weights:  45%|████▍     | 89/199 [00:00<00:00, 255.42it/s]Loading weights:  62%|██████▏   | 124/199 [00:00<00:00, 248.63it/s]Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 220.13it/s]Loading weights:  89%|████████▉ | 177/199 [00:00<00:00, 221.42it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 242.78it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    21.9s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    22.5s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    22.5s] tokenizing train/val
+[    39.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    45.8s] resumed from checkpoint: step 1550/1750, epoch 2, skipping 675 batches
+[  1446.7s] epoch 2 step 1600/1750 loss 1.1950 lr 1.90e-06
+[  1458.0s] checkpoint saved at step 1600 (epoch 2, batch 725)
+[  2769.9s] checkpoint saved at step 1650 (epoch 2, batch 775)
+[  4126.2s] epoch 2 step 1700/1750 loss 1.1554 lr 6.35e-07
+[  4137.2s] checkpoint saved at step 1700 (epoch 2, batch 825)
+[  5456.8s] checkpoint saved at step 1750 (epoch 2, batch 875)
+[  6580.0s] epoch 2 done: val acc 0.4879 macro-F1 0.4630
+[  6590.7s] checkpoint saved at step 1750 (epoch 3, batch 0)
+[  6590.7s] evaluating on full test split (33,041 speeches), streamed
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/199 [00:00<00:01, 135.30it/s]Loading weights:  25%|██▍       | 49/199 [00:00<00:00, 230.51it/s]Loading weights:  37%|███▋      | 73/199 [00:00<00:00, 194.44it/s]Loading weights:  51%|█████▏    | 102/199 [00:00<00:00, 187.95it/s]Loading weights:  61%|██████▏   | 122/199 [00:00<00:00, 189.48it/s]Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 121.86it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 210.37it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    17.3s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    18.4s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    18.4s] tokenizing train/val
+[    35.7s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    52.8s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    52.8s] evaluating on full test split (33,041 speeches), streamed
+[     0.0s] loading tokenizer + model
+Could not reach the Hub (Server disconnected without sending a response.). Using cached commit hash for 'dbmdz/bert-base-german-cased'.
+'Server disconnected without sending a response.' thrown while requesting GET https://huggingface.co/api/models/dbmdz/bert-base-german-cased/tree/main
+Retrying in 1s [Retry 1/5].
+Could not reach the Hub (Server disconnected without sending a response.). Using cached commit hash for 'dbmdz/bert-base-german-cased'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 44/199 [00:00<00:00, 403.15it/s]Loading weights:  43%|████▎     | 85/199 [00:00<00:00, 347.02it/s]Loading weights:  61%|██████    | 121/199 [00:00<00:00, 324.55it/s]Loading weights:  77%|███████▋  | 154/199 [00:00<00:00, 312.12it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 349.33it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    15.0s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    15.6s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    15.6s] tokenizing train/val
+[    29.8s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    51.8s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    51.9s] evaluating on full test split (33,041 speeches), streamed
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  21%|██        | 42/199 [00:00<00:00, 365.69it/s]Loading weights:  41%|████      | 82/199 [00:00<00:00, 365.02it/s]Loading weights:  61%|██████    | 121/199 [00:00<00:00, 375.61it/s]Loading weights:  80%|███████▉  | 159/199 [00:00<00:00, 296.27it/s]Loading weights:  96%|█████████▌| 191/199 [00:00<00:00, 286.84it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 322.23it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    18.7s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    19.3s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    19.3s] tokenizing train/val
+[    33.9s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    47.5s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    47.5s] evaluating on full test split (33,041 speeches), streamed
+[     0.0s] loading tokenizer + model
+Could not reach the Hub (Server disconnected without sending a response.). Using cached commit hash for 'dbmdz/bert-base-german-cased'.
+'Server disconnected without sending a response.' thrown while requesting GET https://huggingface.co/api/models/dbmdz/bert-base-german-cased/tree/main
+Retrying in 1s [Retry 1/5].
+Could not reach the Hub (Server disconnected without sending a response.). Using cached commit hash for 'dbmdz/bert-base-german-cased'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   8%|▊         | 15/199 [00:00<00:01, 138.67it/s]Loading weights:  28%|██▊       | 55/199 [00:00<00:00, 200.45it/s]Loading weights:  40%|████      | 80/199 [00:00<00:00, 205.11it/s]Loading weights:  51%|█████     | 101/199 [00:00<00:00, 146.12it/s]Loading weights:  59%|█████▉    | 118/199 [00:00<00:00, 147.45it/s]Loading weights:  78%|███████▊  | 155/199 [00:00<00:00, 195.27it/s]Loading weights:  88%|████████▊ | 176/199 [00:00<00:00, 198.79it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 206.74it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    19.9s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    21.0s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    21.0s] tokenizing train/val
+[    44.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    52.7s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    52.7s] evaluating on full test split (33,041 speeches), streamed
+[     0.0s] loading tokenizer + model
+'Server disconnected without sending a response.' thrown while requesting GET https://huggingface.co/api/models/dbmdz/bert-base-german-cased/tree/main/additional_chat_templates
+Retrying in 1s [Retry 1/5].
+'Server disconnected without sending a response.' thrown while requesting GET https://huggingface.co/api/models/dbmdz/bert-base-german-cased/tree/main
+Retrying in 1s [Retry 1/5].
+Could not reach the Hub (Server disconnected without sending a response.). Using cached commit hash for 'dbmdz/bert-base-german-cased'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 32/199 [00:00<00:00, 203.58it/s]Loading weights:  38%|███▊      | 76/199 [00:00<00:00, 310.00it/s]Loading weights:  55%|█████▌    | 110/199 [00:00<00:00, 270.43it/s]Loading weights:  76%|███████▌  | 151/199 [00:00<00:00, 289.13it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 313.44it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    16.2s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    16.7s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    16.7s] tokenizing train/val
+[    31.2s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    55.5s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    55.5s] evaluating on full test split (33,041 speeches), streamed
+[   231.5s] test eval progress: 200 speeches (saved)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 23/199 [00:00<00:01, 134.23it/s]Loading weights:  29%|██▊       | 57/199 [00:00<00:00, 216.77it/s]Loading weights:  42%|████▏     | 84/199 [00:00<00:00, 229.18it/s]Loading weights:  60%|█████▉    | 119/199 [00:00<00:00, 237.18it/s]Loading weights:  75%|███████▌  | 150/199 [00:00<00:00, 255.93it/s]Loading weights:  96%|█████████▋| 192/199 [00:00<00:00, 289.66it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 263.12it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    12.8s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    13.4s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    13.4s] tokenizing train/val
+[    27.7s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    48.5s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    48.5s] evaluating on full test split (33,041 speeches), streamed
+[    48.7s] resuming test eval: 200 speeches already evaluated
+[   229.0s] test eval progress: 400 speeches (saved)
+[   401.0s] test eval progress: 600 speeches (saved)
+[   573.2s] test eval progress: 800 speeches (saved)
+[   748.5s] test eval progress: 1000 speeches (saved)
+[   925.3s] test eval progress: 1200 speeches (saved)
+[  1102.7s] test eval progress: 1400 speeches (saved)
+[  1281.3s] test eval progress: 1600 speeches (saved)
+[  1458.6s] test eval progress: 1800 speeches (saved)
+[  1634.1s] test eval progress: 2000 speeches (saved)
+[  1813.3s] test eval progress: 2200 speeches (saved)
+[  1994.7s] test eval progress: 2400 speeches (saved)
+[  2177.4s] test eval progress: 2600 speeches (saved)
+[  2358.4s] test eval progress: 2800 speeches (saved)
+[  2539.6s] test eval progress: 3000 speeches (saved)
+[  2723.5s] test eval progress: 3200 speeches (saved)
+[  2914.0s] test eval progress: 3400 speeches (saved)
+[  3090.6s] test eval progress: 3600 speeches (saved)
+[  3267.0s] test eval progress: 3800 speeches (saved)
+[  3444.4s] test eval progress: 4000 speeches (saved)
+[  3631.2s] test eval progress: 4200 speeches (saved)
+[  3806.6s] test eval progress: 4400 speeches (saved)
+[     0.0s] loading tokenizer + model
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  17%|█▋        | 33/199 [00:00<00:00, 320.21it/s]Loading weights:  33%|███▎      | 66/199 [00:00<00:00, 242.84it/s]Loading weights:  63%|██████▎   | 125/199 [00:00<00:00, 372.52it/s]Loading weights:  83%|████████▎ | 166/199 [00:00<00:00, 344.34it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 334.39it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    13.4s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    14.0s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    14.0s] tokenizing train/val
+[    31.0s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[    39.2s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[    39.2s] evaluating on full test split (33,041 speeches), streamed
+[    39.3s] resuming test eval: 4400 speeches already evaluated
+[   250.6s] test eval progress: 4600 speeches (saved)
+[   478.4s] test eval progress: 4800 speeches (saved)
+[   652.3s] test eval progress: 5000 speeches (saved)
+[   830.3s] test eval progress: 5200 speeches (saved)
+[  1013.8s] test eval progress: 5400 speeches (saved)
+[  1196.4s] test eval progress: 5600 speeches (saved)
+[  1385.0s] test eval progress: 5800 speeches (saved)
+[  1564.6s] test eval progress: 6000 speeches (saved)
+[  1736.8s] test eval progress: 6200 speeches (saved)
+[  1907.7s] test eval progress: 6400 speeches (saved)
+[  2079.2s] test eval progress: 6600 speeches (saved)
+[  2256.6s] test eval progress: 6800 speeches (saved)
+[  2437.2s] test eval progress: 7000 speeches (saved)
+[  2607.3s] test eval progress: 7200 speeches (saved)
+[  2781.3s] test eval progress: 7400 speeches (saved)
+[  2955.2s] test eval progress: 7600 speeches (saved)
+[  3134.6s] test eval progress: 7800 speeches (saved)
+[  3311.3s] test eval progress: 8000 speeches (saved)
+[  3484.3s] test eval progress: 8200 speeches (saved)
+[  3658.5s] test eval progress: 8400 speeches (saved)
+[  3834.1s] test eval progress: 8600 speeches (saved)
+[  4007.3s] test eval progress: 8800 speeches (saved)
+[  4182.3s] test eval progress: 9000 speeches (saved)
+[  4356.4s] test eval progress: 9200 speeches (saved)
+[  4531.0s] test eval progress: 9400 speeches (saved)
+[  4702.9s] test eval progress: 9600 speeches (saved)
+[  4880.9s] test eval progress: 9800 speeches (saved)
+[  5060.8s] test eval progress: 10000 speeches (saved)
+[  5237.9s] test eval progress: 10200 speeches (saved)
+[  5416.6s] test eval progress: 10400 speeches (saved)
+[  5593.7s] test eval progress: 10600 speeches (saved)
+[  5770.0s] test eval progress: 10800 speeches (saved)
+[  5942.6s] test eval progress: 11000 speeches (saved)
+[  6115.0s] test eval progress: 11200 speeches (saved)
+[  6290.5s] test eval progress: 11400 speeches (saved)
+[  6466.7s] test eval progress: 11600 speeches (saved)
+[  6643.4s] test eval progress: 11800 speeches (saved)
+[  6820.7s] test eval progress: 12000 speeches (saved)
+[  6995.8s] test eval progress: 12200 speeches (saved)
+[  7175.8s] test eval progress: 12400 speeches (saved)
+[     0.0s] loading tokenizer + model
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+HTTP Error 429 thrown while requesting GET https://huggingface.co/api/models/dbmdz/bert-base-german-cased/tree/main/additional_chat_templates
+Rate limited. Waiting 77.0s before retry [Retry 1/5].
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  19%|█▉        | 38/199 [00:00<00:00, 307.64it/s]Loading weights:  35%|███▍      | 69/199 [00:00<00:00, 186.84it/s]Loading weights:  68%|██████▊   | 135/199 [00:00<00:00, 316.57it/s]Loading weights:  86%|████████▋ | 172/199 [00:00<00:00, 327.43it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 311.45it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dbmdz/bert-base-german-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[    97.1s] sampled data/processed/train.parquet: 7000 rows ({'CDU/CSU': 1000, 'SPD': 1000, 'FDP': 1000, 'Grüne': 1000, 'DIE LINKE.': 1000, 'PDS': 1000, 'AfD': 1000}) from 264428 scanned
+[    97.5s] sampled data/processed/validation.parquet: 1400 rows ({'CDU/CSU': 200, 'SPD': 200, 'FDP': 200, 'Grüne': 200, 'DIE LINKE.': 200, 'PDS': 200, 'AfD': 200}) from 32910 scanned
+[    97.5s] tokenizing train/val
+[   111.1s] train 7000 | val 1400 | 875 steps/epoch x 2 = 1750 steps, warmup 175
+[   118.8s] resumed from checkpoint: step 1750/1750, epoch 3, skipping 0 batches
+[   118.8s] evaluating on full test split (33,041 speeches), streamed
+[   118.8s] resuming test eval: 12400 speeches already evaluated

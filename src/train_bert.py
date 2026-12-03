@@ -267,14 +267,40 @@ def main():
                         loss_log)
 
     # ---- final evaluation on the FULL test split, streamed ----
+    # Resumable (2026-12-02, after three eval runs died with VM restarts):
+    # predictions are saved after every parquet batch to
+    # results/stage4_test_partial.npz; a relaunch skips the speeches
+    # already evaluated (stream order and filtering are deterministic,
+    # and predict() is deterministic in eval mode) and continues.
+    # 2026-12-03: batch was 2000 speeches, so the first save was ~15-20
+    # min into the eval and five runs died before any save (0 speeches
+    # ever saved, no partial file). Batch is now 200, so a restart
+    # loses at most ~1-2 min of eval work.
+    PARTIAL = "results/stage4_test_partial.npz"
     log("evaluating on full test split (33,041 speeches), streamed")
     test_preds, test_gold = [], []
-    pf = pq.ParquetFile("data/processed/test.parquet")
     n_test = 0
-    for batch in pf.iter_batches(batch_size=2000, columns=["faction", "text"]):
+    if os.path.exists(PARTIAL):
+        try:
+            saved = np.load(PARTIAL)
+            test_preds.append(saved["pred"]); test_gold.append(saved["gold"])
+            n_test = int(len(saved["gold"]))
+            log(f"resuming test eval: {n_test} speeches already evaluated")
+        except Exception as e:
+            log(f"partial eval file unreadable ({e}); starting eval from zero")
+            test_preds, test_gold, n_test = [], [], 0
+    to_skip = n_test
+    pf = pq.ParquetFile("data/processed/test.parquet")
+    for batch in pf.iter_batches(batch_size=200, columns=["faction", "text"]):
         d = batch.to_pandas()
         keep = [(t, LABEL2ID[f]) for f, t in zip(d["faction"], d["text"])
                 if f in LABEL2ID and isinstance(t, str) and t.strip()]
+        if to_skip:
+            if to_skip >= len(keep):
+                to_skip -= len(keep)
+                continue
+            keep = keep[to_skip:]
+            to_skip = 0
         if not keep:
             continue
         texts = [t for t, _ in keep]
@@ -286,8 +312,11 @@ def main():
         p, _ = predict(model, loader)
         test_preds.append(p); test_gold.append(labels)
         n_test += len(labels)
-        if n_test % 10000 < 2000:
-            log(f"test eval progress: {n_test} speeches")
+        with open(PARTIAL + ".tmp", "wb") as fh:
+            np.savez(fh, pred=np.concatenate(test_preds),
+                     gold=np.concatenate(test_gold))
+        os.replace(PARTIAL + ".tmp", PARTIAL)
+        log(f"test eval progress: {n_test} speeches (saved)")
     y_pred = np.concatenate(test_preds)
     y_true = np.concatenate(test_gold)
     log(f"test eval done: {len(y_true)} speeches")
@@ -335,6 +364,9 @@ def main():
     }
     with open("results/stage4_bert_results.json", "w") as fh:
         json.dump(results, fh, indent=2, ensure_ascii=False)
+    if os.path.exists(PARTIAL):
+        os.remove(PARTIAL)
+        log("partial eval file removed (test eval complete)")
     plot_cm(np.array(test_m["confusion_matrix"]),
             "figures/confusion_matrix_bert.png",
             "German BERT — confusion matrix (test, row-normalised counts)")

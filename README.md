@@ -21,3 +21,5 @@ Can a machine-learning model tell which political party a speaker belongs to, fr
 **Stage 2: dataset built** — 330,379 labelled MP speeches (≥ 20 words) in 7 factions (CDU/CSU, SPD, FDP, Grüne, DIE LINKE., PDS, AfD), split 80/10/10 into train 264,428 / validation 32,910 / test 33,041 (seed 42, zero id overlap; see `results/stage2_cleaning_log.md`).
 
 **Stage 3: TF-IDF baselines** — streaming TF-IDF (word 1–2 grams, 2^18 hashed features) + logistic regression and linear SVM on the full train split; test accuracy **0.467 (LR) / 0.486 (SVM)**, macro-F1 **0.384 / 0.434** (majority baseline 0.347, chance 0.143). Biggest confusion is CDU/CSU ↔ SPD; Grüne hardest, AfD over-predicted by the SVM. See `results/stage3_results_note.md`.
+
+**Stage 4: German BERT fine-tuned.** `bert-base-german-cased`, 2 epochs on a documented stratified subset, CPU only: validation accuracy **0.488**, macro-F1 **0.463** on 1,400 held-out speeches (epoch 1: 0.437 / 0.389), above the linear SVM baseline (test macro-F1 0.434). Final evaluation on the full 33,041-speech test split is running as a resumable batched job.
